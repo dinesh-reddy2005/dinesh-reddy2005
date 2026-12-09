@@ -73,7 +73,7 @@ A financial data analytics project focused on transaction analysis, fraud detect
 
 **Tech Stack:** Python, MySQL, Power BI, Google Gemini
 
-🔗 [View Repository](REPLACE_WITH_FINVERSE_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/dinesh-reddy2005/FinVerse.git)
 
 ---
 
@@ -91,7 +91,7 @@ An AI-powered financial knowledge chatbot built using Retrieval-Augmented Genera
 
 **Tech Stack:** Python, LangChain, Groq, Sentence Transformers, Supabase Vector Store
 
-🔗 [View Repository](REPLACE_WITH_FINVERSE_RAG_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/dinesh-reddy2005/FinVerse-RAG-Chatbot.git)
 
 ---
 
