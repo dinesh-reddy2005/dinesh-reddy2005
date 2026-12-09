@@ -25,7 +25,6 @@ I enjoy working with Python, Machine Learning, Generative AI, SQL, and Data Visu
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 ### AI, Machine Learning & Generative AI
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -36,7 +35,6 @@ I enjoy working with Python, Machine Learning, Generative AI, SQL, and Data Visu
 ### Databases & Tools
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
@@ -97,21 +95,8 @@ An AI-powered financial knowledge chatbot built using Retrieval-Augmented Genera
 
 ---
 
-## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dinesh-reddy2005&show_icons=true&hide_border=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dinesh-reddy2005&layout=compact&hide_border=true&theme=default)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=dinesh-reddy2005&hide_border=true&theme=default)
-
----
-
-## 📊 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=dinesh-reddy2005&bg_color=ffffff&color=333333&line=2563eb&point=2563eb&area=true&hide_border=true)
-
----
 
 ## 🎯 Currently Learning
 
@@ -132,7 +117,7 @@ I'm always interested in connecting with developers, learning new technologies, 
 
 💻 **GitHub:** [dinesh-reddy2005](https://github.com/dinesh-reddy2005)
 
-🔗 **LinkedIn:** [Add Your LinkedIn Profile URL Here]
+🔗 **LinkedIn:** (https://www.linkedin.com/in/dundeti-dinesh-kumar-reddy-b8863b2a7/)
 
 ---
 
